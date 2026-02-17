@@ -15,7 +15,7 @@ public class ConexaoDAO {
         Connection conn = null;
         
         try {
-            conn = DriverManager.getConnection("jdbc:mysql://localhost/funbox?user=root&password=cavalohp21");
+            conn = DriverManager.getConnection("jdbc:mysql://localhost/funbox?user=root&password=");
         } catch (SQLException err) {
             JOptionPane.showMessageDialog(null, "Erro ao se conectar ao banco de dados! " + err.getMessage());
         }
